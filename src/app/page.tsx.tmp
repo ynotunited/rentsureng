@@ -1,0 +1,10 @@
+const MapPinIcon = () => (
+  <svg className="fill-current h-6 w-6" viewBox="0 0 24 24" fill="currentColor">
+    <path d="M12 2c5.523 0 10 4.477 10 10s-4.477 10-10 10S2 17.523 2 12 6.477 2 12 2zm0 2c1.103 0 2.04.897 2.04 2s-.937 2-2.04 2-2.04-.897-2.04-2 .937-2 2.04-2zm1 6.538l3.614-2.075L17 8.068l-3.358 1.823 1.065 3.605L14 16.68l-2.735-1.481L9.5 14.45l-1.065-3.605L5 8.068l3.358-1.823L8.386 6.012z" />
+  </svg>
+);
+
+// Avatar component inline since it might not exist in UI
+function Avatar({ name, size = "md", className }: { name: string; size?: 'sm' | 'md' | 'lg'; className?: string }) {
+  const initials = name.split(' ').map(n => n[0]).join('').toUpperCase().slice(0, 2);
+  const sizeClasses = {
